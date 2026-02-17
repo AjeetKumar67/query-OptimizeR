@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+google-generativeai
+sqlparse
+python-multipart
+loguru
+pydantic_settings
